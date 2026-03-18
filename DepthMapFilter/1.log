@@ -1,0 +1,32 @@
+[2026-03-18 13:07:45.955739] [0x00007f2007dcb000] [trace]   Embedded OCIO configuration file: '/usr/share/aliceVision/config.ocio' found.
+Program called with the following parameters:
+ * computeNormalMaps = 0
+ * depthMapsFolder = "/home/sfn/dataset_monstree/MeshroomCache/DepthMap/07f432d6a2a8643fe3d392a16b02c4edbf9ed3ef"
+ * input = "/home/sfn/dataset_monstree/MeshroomCache/StructureFromMotion/d7f12fb39f9093196095c4af9a2f34db470fdaca/sfm.abc"
+ * maxCoresAvailable =  Unknown Type "j" (default)
+ * maxMemoryAvailable = 18446744073709551615 (default)
+ * maxViewAngle = 70
+ * minNumOfConsistentCams = 3
+ * minNumOfConsistentCamsWithLowSimilarity = 4
+ * minViewAngle = 2
+ * nNearestCams = 10
+ * output = "/home/sfn/dataset_monstree/MeshroomCache/DepthMapFilter/28c06ae855047b8b630dad143a32c94b594603d3"
+ * pixSizeBall = 0
+ * pixSizeBallWithLowSimilarity = 0
+ * pixToleranceFactor = 2
+ * rangeSize = 24
+ * rangeStart = 24
+ * verboseLevel = "info"
+
+[13:07:45.977376][info] Hardware:
+[13:07:45.977414][info] 	Detected core count: 16
+[13:07:45.977444][info] 	OpenMP will use 16 cores
+[13:07:45.977490][info] 	Detected available memory: 50496 Mo
+[13:07:45.977503][info] 
+[13:07:46.023630][info] Found 1 image dimension(s): 
+[13:07:46.023681][info] 	- [4032x3024]
+[13:07:46.141473][info] Overall maximum dimension: [2016x1512]
+[13:07:46.141518][info] Filter depth maps.
+[13:07:46.141545][info] Precomputing groups.
+[13:08:07.509102][info] Filtering depth maps.
+[13:08:08.075562][info] Task done in (s): 22.098000

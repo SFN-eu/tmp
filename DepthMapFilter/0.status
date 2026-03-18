@@ -1,0 +1,20 @@
+{
+    "nodeName": "DepthMapFilter_1",
+    "nodeType": "DepthMapFilter",
+    "packageName": "aliceVision",
+    "packageVersion": null,
+    "mrNodeType": "COMMANDLINE",
+    "sessionUid": "6e59b696-22c1-11f1-b51d-d8bbc18b2229",
+    "submitterSessionUid": "6e59b696-22c1-11f1-b51d-d8bbc18b2229",
+    "execMode": "LOCAL",
+    "status": "SUCCESS",
+    "graph": "",
+    "commandLine": "aliceVision_depthMapFiltering  --input \"/home/sfn/dataset_monstree/MeshroomCache/StructureFromMotion/d7f12fb39f9093196095c4af9a2f34db470fdaca/sfm.abc\" --depthMapsFolder \"/home/sfn/dataset_monstree/MeshroomCache/DepthMap/07f432d6a2a8643fe3d392a16b02c4edbf9ed3ef\" --minViewAngle 2.0 --maxViewAngle 70.0 --nNearestCams 10 --minNumOfConsistentCams 3 --minNumOfConsistentCamsWithLowSimilarity 4 --pixToleranceFactor 2.0 --pixSizeBall 0 --pixSizeBallWithLowSimilarity 0 --computeNormalMaps False --verboseLevel \"info\" --output \"/home/sfn/dataset_monstree/MeshroomCache/DepthMapFilter/28c06ae855047b8b630dad143a32c94b594603d3\" --rangeStart 0 --rangeSize 24 ",
+    "env": "",
+    "startDateTime": "2026-03-18 13:07:18.459024",
+    "endDateTime": "2026-03-18 13:07:45.856946",
+    "elapsedTime": 27.397971630096436,
+    "hostname": "ThePC",
+    "returnCode": 0,
+    "elapsedTimeStr": "0:00:27.397972"
+}
